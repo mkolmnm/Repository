@@ -1,0 +1,50 @@
+Audi,A4,2004
+Skoda,Fabia,2015
+BMW,M3,2020
+Volkswagen,Golf,2018
+Ford,Focus,2012
+Toyota,Corolla,2022
+Honda,Civic,2017
+Hyundai,i30,2019
+Kia,Ceed,2021
+Mazda,6,2016
+Mercedes-Benz,C-Class,2023
+BMW,X5,2021
+Audi,Q7,2019
+Skoda,Octavia,2020
+Volkswagen,Passat,2017
+Volvo,XC90,2022
+Lexus,RX,2021
+Porsche,911,2023
+Nissan,Qashqai,2018
+Mitsubishi,Lancer,2015
+Subaru,Impreza,2017
+Suzuki,Swift,2019
+Renault,Clio,2020
+Peugeot,208,2021
+Citroen,C3,2019
+Opel,Astra,2016
+Fiat,500,2022
+Alfa Romeo,Giulia,2021
+Jaguar,XF,2018
+Land Rover,Defender,2023
+Jeep,Wrangler,2022
+Dacia,Duster,2021
+Seat,Leon,2020
+Cupra,Formentor,2023
+Mini,Cooper,2022
+Tesla,Model 3,2023
+Ford,Mustang,2019
+Chevrolet,Camaro,2021
+Dodge,Challenger,2020
+Cadillac,Escalade,2022
+Buick,Enclave,2021
+GMC,Sierra,2023
+Ram,1500,2022
+Infiniti,Q50,2019
+Acura,TLX,2021
+Genesis,G80,2022
+Bentley,Continental,2023
+Aston Martin,DB11,2022
+Ferrari,F8,2021
+Lamborghini,Huracan,2022
